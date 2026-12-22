@@ -1,0 +1,16 @@
+/* CSS variables: define a colour once, reuse it everywhere. */
+:root { --ink: #17324d; --paper: #f3f7f6; --accent: #0b6e69; --line: #c5d6d3; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+main { max-width: 36rem; margin: auto; padding: 1rem; }  /* centred, fits phones */
+h1 { font-size: 2.5rem; margin-bottom: 0; }
+section { border-top: 2px solid var(--line); padding: .5rem 0 1rem; }
+/* FLEXBOX lays items in a line and wraps them when space runs out. */
+form, .row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.row { justify-content: space-between; padding: .35rem 0; }
+input, select, button { font: inherit; padding: .5rem; border: 1px solid var(--line); border-radius: 4px; }
+input:not([type=checkbox]) { flex: 1; min-width: 8rem; }
+button { background: var(--accent); color: white; border-color: var(--accent); cursor: pointer; }
+.tab { background: white; color: var(--ink); margin: 0 .5rem .5rem 0; }
+.tab.on { background: var(--ink); color: white; }
+.error { background: #fde8e8; color: #8a1c1c; padding: .75rem; border-radius: 4px; }

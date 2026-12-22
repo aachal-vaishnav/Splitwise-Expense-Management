@@ -1,0 +1,13 @@
+target/
+out/
+*.class
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+
+frontend/node_modules/
+frontend/dist/
