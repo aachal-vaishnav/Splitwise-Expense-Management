@@ -12,6 +12,8 @@ A full-stack expense-sharing app inspired by Splitwise, built with Java, Spring 
 - Create groups and add members
 - Split expenses equally, by exact amount or by percentage
 - Mark debts as paid and simplify group debts
+- Pastel dashboard with balance bars and dark mode
+- Three one-click demo groups (one per split type) and a copyable settlement summary
 
 **In the core Java service**
 - Remove members (not while they have unsettled balances)
@@ -20,7 +22,7 @@ A full-stack expense-sharing app inspired by Splitwise, built with Java, Spring 
 
 ## Tech stack
 
-Java 17, Spring Boot (REST API), React, Vite, HTML, CSS, JUnit 5, Maven, Docker, Render
+Java 17, Spring Boot (REST API), React, Vite, HTML, CSS, JUnit 5, Maven, Docker, GitHub Actions, Render
 
 ## Architecture
 
